@@ -1,2 +1,9 @@
-# AI governance bootstrap
-Before planning or editing, read .ai/governance.json. Using authorized GitHub credentials, clone the private central repository outside this worktree, checkout the exact ref in the pointer, and run python3 scripts/resolve-context.py guruparam/ShopLedger from that checkout. Read every returned context file. If access or resolution fails, stop and report the blocker. Never copy central knowledge into this repository or expose it to unauthorized services. Do not bypass approval or validation rules.
+# GitHub Copilot bootstrap
+
+This file is intentionally lightweight. Organization and project governance are stored privately in `guruparam/org-ai-governance`, pinned by `.ai/governance.json`.
+
+Before implementation, a capable agent/runtime must resolve the exact pinned central commit and execute the common central `scripts/session.py` protocol described in `AGENTS.md`. If private central context is unavailable, stop rather than infer missing governance.
+
+Application roots: Express server in `server.js`, routes under `routes/`, domain modules under `lib/`, browser client under `public/`.
+
+Do not duplicate central governance content here.
